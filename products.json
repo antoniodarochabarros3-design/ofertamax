@@ -1,0 +1,104 @@
+[
+  {
+    "id": "fone-bluetooth-pro",
+    "name": "Fone Bluetooth Pro",
+    "brand": "OfertaTech",
+    "category": "Eletrônicos",
+    "icon": "🎧",
+    "old": 199.9,
+    "price": 129.9,
+    "discount": 35,
+    "description": "Fone Bluetooth com design moderno e proposta de uso diário. Exemplo de produto para demonstração do catálogo.",
+    "features": [
+      "Conexão Bluetooth",
+      "Design compacto",
+      "Uso diário"
+    ],
+    "link": "#"
+  },
+  {
+    "id": "smartwatch-fit",
+    "name": "Smartwatch Fit",
+    "brand": "OfertaTech",
+    "category": "Eletrônicos",
+    "icon": "⌚",
+    "old": 299.9,
+    "price": 179.9,
+    "discount": 40,
+    "description": "Smartwatch esportivo para acompanhar sua rotina. Produto demonstrativo para o catálogo.",
+    "features": [
+      "Tela digital",
+      "Acompanhamento de atividades",
+      "Pulseira confortável"
+    ],
+    "link": "#"
+  },
+  {
+    "id": "air-fryer-4l",
+    "name": "Air Fryer 4L",
+    "brand": "CasaMix",
+    "category": "Casa",
+    "icon": "🍳",
+    "old": 499.9,
+    "price": 329.9,
+    "discount": 34,
+    "description": "Air fryer para preparar receitas práticas no dia a dia.",
+    "features": [
+      "Capacidade de 4 litros",
+      "Cesto removível",
+      "Controle de temperatura"
+    ],
+    "link": "#"
+  },
+  {
+    "id": "tenis-casual",
+    "name": "Tênis Casual",
+    "brand": "UrbanStyle",
+    "category": "Moda",
+    "icon": "👟",
+    "old": 249.9,
+    "price": 159.9,
+    "discount": 36,
+    "description": "Tênis casual versátil para compor diferentes looks.",
+    "features": [
+      "Design casual",
+      "Uso cotidiano",
+      "Estilo versátil"
+    ],
+    "link": "#"
+  },
+  {
+    "id": "kit-skincare",
+    "name": "Kit Skincare",
+    "brand": "BeautyLab",
+    "category": "Beleza",
+    "icon": "🧴",
+    "old": 189.9,
+    "price": 119.9,
+    "discount": 37,
+    "description": "Kit demonstrativo para cuidados pessoais e rotina de beleza.",
+    "features": [
+      "Kit completo",
+      "Uso diário",
+      "Embalagem prática"
+    ],
+    "link": "#"
+  },
+  {
+    "id": "furadeira-650w",
+    "name": "Furadeira 650W",
+    "brand": "FerramentaPro",
+    "category": "Ferramentas",
+    "icon": "🔧",
+    "old": 359.9,
+    "price": 229.9,
+    "discount": 36,
+    "description": "Furadeira elétrica para pequenos trabalhos e projetos domésticos.",
+    "features": [
+      "650W",
+      "Uso doméstico",
+      "Empunhadura ergonômica"
+    ],
+    "link": "#"
+  }
+]
